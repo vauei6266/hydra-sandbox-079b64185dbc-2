@@ -26,7 +26,6 @@ jobs:
       uses: actions/setup-python@v6
       with:
         python-version: ${{ matrix.python-version }}
-        cache: 'pip'
     
     # Install tox and dependencies
     - name: Install tox
